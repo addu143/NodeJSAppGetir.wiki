@@ -1,1 +1,1 @@
-RESTful API with a single endpoint that fetches the data in the provided MongoDB collection and returns the results in the requested format.
+A RESTful API with a single endpoint that fetches and filter the data based on the provided request from the provided MongoDB collection.
