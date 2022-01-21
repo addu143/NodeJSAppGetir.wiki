@@ -1,0 +1,1 @@
+RESTful API with a single endpoint that fetches the data in the provided MongoDB collection and returns the results in the requested format.
