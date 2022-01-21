@@ -1,4 +1,4 @@
-### URL: https://nodejsappgetir.azurewebsites.net/api/getRecords
+### URL: https://nodejsappgetir.azurewebsites.net/api/caseStudy/filter
 
 ### Request Payload, Sample:
 `{
