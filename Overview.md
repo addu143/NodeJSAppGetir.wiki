@@ -1,1 +1,0 @@
-A RESTful API with a single endpoint that fetches and filter the data based on the provided request from the provided MongoDB collection.
